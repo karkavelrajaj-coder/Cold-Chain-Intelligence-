@@ -53,7 +53,7 @@ TRUCKS = {
         ],
     },
     "TRK-03": {
-        "product": "Mango", "driver": "Suresh", "depot": WAREHOUSE_A,
+        "product": "Mango", "driver": "Suresh", "depot": (25.31, 55.47),
         "stops": [
             {"name": "Sunrise Mart, Mirdif", "lat": 25.22, "lon": 55.42, "tick": 14},
             {"name": "Harvest Hub, Silicon Oasis", "lat": 25.12, "lon": 55.38, "tick": 30},
